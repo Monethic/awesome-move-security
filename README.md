@@ -192,6 +192,7 @@
 | Zellic public audit report repository                                       | [Link](https://github.com/Zellic/publications) |
 | Sui Foundation public security audits                                       | [Link](https://github.com/sui-foundation/security-audits) |
 | SlowMist public security knowledge base                                     | [Link](https://github.com/slowmist/Knowledge-Base) |
+| Claude Code skill for Move (Sui + Aptos) smart contract security auditing by [@Panther](https://x.com/thepantherplus) | [Link](https://github.com/pantheraudits/move-auditor) |
 
 
 
@@ -227,4 +228,4 @@ This compilation is for educational and research purposes only. Links are provid
 
 ---
 
-*Last updated: December 2025*
+*Last updated: March 2026*
